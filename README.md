@@ -1,5 +1,11 @@
 # 💫 About Me:
-🔭 I'm currently working on: Client projects at Ikieguy Software Limited (details under NDA), plus personal automation workflows in n8n<br>🤝 I'm looking for help with: Nothing specific right now, open to interesting collaborations<br>🌱 I'm currently learning: Data analysis<br>💬 Ask me about: Voice AI agents, LoadPro (outbound voice campaigns on VAPI), Anansiate (AI audiobooks), or n8n automation<br>⚡ Fun fact: I once built a fully automated TikTok content pipeline that generates anime wallpapers end-to-end — no human touching a single frame 
+👋 I'm Ayiku, from Tema, Ghana<br>
+✍️ I write code for work and devotional poetry for myself<br>
+🍥 Anime fan. Currently watching: [your current show]<br>
+🇩🇪 Learning German one "sehr gut" at a time<br>
+🕷️ I like names with a story behind them. My audiobook project, Anansiate, is named after Anansi, the spider who owned all the stories<br>
+🏪 Side quest: building a POS app for my mom's provision store<br>
+⚡ Fun fact: I once got a computer to make anime wallpapers and post them to TikTok without me touching a single frame
 
 
 ## 🌐 Socials:
