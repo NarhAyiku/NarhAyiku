@@ -1,11 +1,10 @@
 # 💫 About Me:
 👋 I'm Ayiku, from Tema, Ghana<br>
 ✍️ I write code for work and devotional poetry for myself<br>
-🍥 Anime fan. Currently watching: [BLACK CLOVER]<br>
+🍥 Anime fan. Currently watching: BLACK CLOVER <br>
 🇩🇪 Learning German one "sehr gut" at a time<br>
 🕷️ I like names with a story behind them. My audiobook project, Anansiate, is named after Anansi, the spider who owned all the stories<br>
 🏪 Side quest: building a POS app for my mom's provision store<br>
-⚡ Fun fact: I once got a computer to make anime wallpapers and post them to TikTok without me touching a single frame
 
 
 ## 🌐 Socials:
